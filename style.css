@@ -1,0 +1,225 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #232526, #414345);
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1; 
+    padding: 20px;
+}
+
+/* =====================
+   Header
+===================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: rgba(0,0,0,0.4);
+}
+
+.logo {
+    font-size: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 15px;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+nav a.active,
+nav a:hover {
+    color: #00eaff;
+}
+
+/* =====================
+   Hero Section (Home)
+===================== */
+.hero {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin: 0;
+    color: #00eaff;
+}
+
+.hero p {
+    color: #ccc;
+    margin-top: 10px;
+}
+
+/* =====================
+   Titles
+===================== */
+.title,
+.page-title {
+    text-align: center;
+    padding: 25px 0;
+    font-size: 32px;
+    font-weight: bold;
+    color: #00eaff;
+}
+
+/* =====================
+   Gallery
+===================== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 30px 0;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    transition: transform .4s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+.card:hover img {
+    opacity: 0.85;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+    background: rgba(0,0,0,.55);
+    font-size: 17px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.card:hover .caption {
+    opacity: 1;
+}
+
+/* =====================
+   Contact Form
+===================== */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.contact-form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #00eaff;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #00bcd4;
+}
+
+/* =====================
+   Footer
+===================== */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.4);
+}
+
+/* =====================
+   Lightbox
+===================== */
+#lightbox {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+#lightbox img {
+    max-width: 85%;
+    max-height: 85%;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.3);
+}
+
+#close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    font-size: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+/* =====================
+   Responsive
+===================== */
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav a {
+        margin: 10px 10px 0 0;
+    }
+}

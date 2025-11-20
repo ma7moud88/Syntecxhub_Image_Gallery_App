@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h2 class="logo">Image Gallery App</h2>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="main">
+      <h1 class="title">Image Gallery</h1>
+
+      <div class="gallery">
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=1" />
+          <div class="caption">Image 1</div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=2" />
+          <div class="caption">Image 2</div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=3" />
+          <div class="caption">Image 3</div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=4" />
+          <div class="caption">Image 4</div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=5" />
+          <div class="caption">Image 5</div>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/500/350?random=6" />
+          <div class="caption">Image 6</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Image Gallery</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+      <span id="close">&times;</span>
+      <img id="lightbox-img" src="" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
